@@ -19,3 +19,11 @@ On Arch simply run,
 ```sh
 pacman -Syu lld llvm qemu clang
 ```
+
+Check if your clang installation supports RISC-V with
+
+```sh
+clang -print-targets | grep riscv32
+```
+
+It should show the riscv target lines.
